@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Товары</title>
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/bootstrap-icons/bootstrap-icons.css" />
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#"
+            ><img src="assets/image/logo.png" alt="" width="24" height="24" />
+            Мой сайт</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle
+navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html"
+                  ><i class="bi-house"></i> Главная</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="products.html"
+                  ><i class="bi bi-bag"></i> Товары</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html"
+                  ><i class="bi bi-info-square"></i> О нас</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="container">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h1>Товары</h1>
+        <div>
+          <button
+            class="btn btn-outline-secondary"
+            onclick="location.href='products-table.html'"
+          >
+            <i class="bi-card-list"></i> Перейти к таблице
+          </button>
+        </div>
+      </div>
+      <div class="card shadow rounded my-3">
+        <div class="card-body">
+          <div class="row">
+            <div class="col-md-2">
+              <img src="assets/image/t1.png" class="product-image" />
+            </div>
+            <div class="col-md-10 d-flex flex-column">
+              <div class="product-name">Видеокарта RTX 3090</div>
+              <div class="product-description">MSI GeForce RTX 3090 Suprime X</div>
+              <div class="flex-grow-1"></div>
+              <div class="d-flex justify-content-end">
+                <div class="product-price">
+                  Цена: <strong>92 000 руб.</strong>
+                </div>
+                <button
+                  class="btn btn-warning"
+                  title="В корзину"
+                  onclick="alert('Товар добавлен в корзину')"
+                >
+                  <i class="bi bi-cart"></i>
+                  <span class="d-none d-md-inline">В корзину</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card shadow rounded my-3">
+        <div class="card-body">
+          <div class="row">
+            <div class="col-md-2">
+              <img src="assets/image/t2.png" class="product-image" />
+            </div>
+            <div class="col-md-10 d-flex flex-column">
+              <div class="product-name">Материнская плата ASUS ROG</div>
+              <div class="product-description">
+                ASUS ROG Strix Z890-E Gaming WiFi
+              </div>
+              <div class="flex-grow-1"></div>
+              <div class="d-flex justify-content-end">
+                <div class="product-price">
+                  Цена: <strong>45 000 руб.</strong>
+                </div>
+                <button
+                  class="btn btn-warning"
+                  title="В корзину"
+                  onclick="alert('Товар добавлен в корзину')"
+                >
+                  <i class="bi bi-cart"></i>
+                  <span class="d-none d-md-inline">В корзину</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card shadow rounded my-3">
+        <div class="card-body">
+          <div class="row">
+            <div class="col-md-2">
+              <img src="assets/image/t3.png" class="product-image" />
+            </div>
+            <div class="col-md-10 d-flex flex-column">
+              <div class="product-name">Операвтивная память G.Skill</div>
+              <div class="product-description">
+                G.Skill TRIDENT Z5 RGB Black (32Gb/6000MHz)
+              </div>
+              <div class="flex-grow-1"></div>
+              <div class="d-flex justify-content-end">
+                <div class="product-price">
+                  Цена: <strong>123 000 руб.</strong>
+                </div>
+                <button
+                  class="btn btn-warning"
+                  title="В корзину"
+                  onclick="alert('Товар добавлен в корзину')"
+                >
+                  <i class="bi bi-cart"></i>
+                  <span class="d-none d-md-inline">В корзину</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer></footer>
+  </body>
+</html>

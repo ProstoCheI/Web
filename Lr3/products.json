@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Видеокарта RTX 3090",
+    "description": "MSI GeForce RTX 3090 Suprime X",
+    "priceText": "92 000 руб.",
+    "image": "/assets/img/t1.png",
+    "buttonText": " В корзину"
+  },
+  {
+    "id": 2,
+    "title": "Материнская плата ASUS ROG",
+    "description": "ASUS ROG Strix Z890-E Gaming WiFi",
+    "priceText": "45 000 руб.",
+    "image": "/assets/img/t2.png",
+    "buttonText": " В корзину"
+  },
+  {
+    "id": 3,
+    "title": "Операвтивная память G.Skill",
+    "description": "G.Skill TRIDENT Z5 RGB Black (32Gb/6000MHz) (Смерть в нищете)",
+    "priceText": "123 000 руб.",
+    "image": "/assets/img/t3.png",
+    "buttonText": " В корзину"
+  },
+  {
+    "id": 4,
+    "title": "Корпус DeepCool",
+    "description": "DeepCool CK560 WH",
+    "priceText": "10 000 руб.",
+    "image": "/assets/img/t4.png",
+    "buttonText": " В корзину"
+  },
+  {
+    "id": 5,
+    "title": "СВО MSI",
+    "description": "MSI MEG CORELIQUID S360",
+    "priceText": "32 000 руб.",
+    "image": "/assets/img/t5.png",
+    "buttonText": " В корзину"
+  },
+  {
+    "id": 6,
+    "title": "SSD M.2 Samsung 1TB",
+    "description": "SSD M.2 Samsung 980 PRO 1TB",
+    "priceText": "22 000 руб.",
+    "image": "/assets/img/t6.png",
+    "buttonText": " В корзину"
+  },
+  {
+    "id": 7,
+    "title": "Видеокарта RTX 5090",
+    "description": "ASUS GeForce RTX 5090 ROG Astral BTF OC Edition",
+    "priceText": "450 000 руб.",
+    "image": "/assets/img/t7.png",
+    "buttonText": " В корзину"
+  }
+]

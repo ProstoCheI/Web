@@ -1,0 +1,41 @@
+@import "./bootstrap/css/bootstrap.css";
+@import "./bootstrap-icons/bootstrap-icons.css";
+
+body {
+  padding-top: 0;
+  background: #f8f9fa;
+}
+.list-group-item {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.list-group-item:hover {
+  background-color: #f8f9fa;
+}
+
+.list-group-item.active {
+  background-color: #e9e9e9;
+  border-color: #e9e9e9;
+  color: black
+}
+
+.todo-text {
+  border: none;
+  background: transparent;
+  box-shadow: none !important;
+}
+
+.todo-text:focus {
+  background-color: #e9e9e9;
+  border-radius: 4px;
+}
+
+.form-check-input:checked {
+  background-color: #1364f7;
+  border-color: #1364f7;
+}
+
+.text-decoration-line-through {
+  text-decoration: line-through;
+}

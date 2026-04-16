@@ -1,0 +1,128 @@
+.reviews-section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+.reviews-title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+.review-card {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.review-author {
+  font-weight: bold;
+  color: #2c3e50;
+}
+.review-date {
+  color: #7f8c8d;
+  font-size: 0.9em;
+}
+.review-rating {
+  color: #f39c12;
+  margin: 10px 0;
+}
+.review-text {
+  line-height: 1.6;
+  color: #555;
+}
+
+.avatar {
+  border-radius: 50%;
+  width: 100%;
+}
+.avatar-post {
+  margin-top: 1rem;
+  font-size: 1.4rem;
+  text-align: center;
+  color: rgb(0, 0, 0);
+}
+.avatar-text {
+  text-decoration: none;
+  color: rgb(140, 140, 140);
+  font-size: 1.1rem;
+  text-align: center;
+}
+.email {
+  text-align: center;
+}
+.email-text {
+  text-decoration: none;
+  color: rgb(105, 105, 105);
+}
+.email:hover {
+  background-color: rgb(224, 224, 224);
+  padding: 2px;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+}
+.col-md-4:hover {
+  background-color: rgb(117, 196, 177);
+  padding: 2px;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+}
+
+.info-card .info-item {
+  margin-bottom: 1rem;
+}
+
+.contact-phone {
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+.card .avatar {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.25rem;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.product-image {
+
+  width: 100%;
+  border-radius: 0.5rem;
+  border: 1px solid rgb(210, 210, 210);
+}
+.product-name {
+  font-size: 1.4rem;
+}
+.product-description {
+  font-size: 1.1rem;
+  color: rgb(60, 60, 60);
+}
+.product-price {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgb(210, 210, 210);
+  margin: 0 1rem;
+}
+
+.product-table-img {
+  width: 80px;
+  height: auto;
+  object-fit: contain;
+}
+.table-actions .btn {
+  min-width: 110px;
+}
+@media (max-width: 575.98px) {
+  .col-description {
+    display: none;
+  }
+}
+
